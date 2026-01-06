@@ -1,0 +1,21 @@
+#custom-gallery-list { 
+    display: flex;
+    gap: 10px; 
+}
+#custom-gallery-list li {
+    list-style: none; position: relative; 
+}
+.remove-image { 
+    position: absolute; 
+    top: 0; 
+    right: 0; 
+    color: #000; 
+    padding: 2px; 
+    cursor: pointer;
+}
+.remove-image:hover { 
+    color: red;
+}
+body .fixed .column-comments {
+    width: 32em;
+}   
